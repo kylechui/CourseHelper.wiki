@@ -15,7 +15,8 @@
 - [X] Implement command that gives the user information about a certain class:
   - [X] Course ID/name/description
   - [X] List of pre-requisite courses necessary to take that class
-  - [X] Whether or not the user has taken the class, whether or not the user can take that class, which courses are still needed to take it
+  - [X] Whether or not the user has taken the class, whether or not the user can
+    take that class, which courses are still needed to take it
     - [ ] Figure out how DFS should work for choices and pathways
 
 
