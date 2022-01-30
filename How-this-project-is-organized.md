@@ -9,18 +9,17 @@ This project is split into a few different categories:
 
 **Note:** This will most likely be deprecated in favor of `Users/[username].txt`
 in the near future!
-* Text "databases" (`Courses/*`)
+* Course "databases" (`Courses/*`)
   * Course descriptions (`[department]_descriptions.txt`)
   * Course ID values (`[department]_IDs.txt`)
   * Course prerequisite relationships (`[department]_prereqs.txt`)
+* User "databases" (`Users/*`)
+  * Current user's taken classes, one per line (`[username].txt`)
 
 ## `main.cpp`
 Before the main event loop, this file first:
 * Loads in all of the information found in `Courses/`
-* Loads in the user information found in `user.txt`
-
-**Note:** This will most likely be deprecated in favor of loading the user's
-profile and settings on demand, via a `user [username]` command.
+* Initializes an empty user
 
 The main loop then consists of:
 * Taking input from the user
@@ -46,9 +45,3 @@ because I'm not that great with RegExp :skull: (see the README for more info).
 ## `utils.cpp`
 This just contains a few useful functions that have been extracted/abstracted
 into a separate file. See the function comments for more information.
-
-## `user.txt`
-**Deprecation warning:** This will undergo a massive change in a later update.
-
-Currently holds a simple list of courses that the user has taken, each on its
-own line.

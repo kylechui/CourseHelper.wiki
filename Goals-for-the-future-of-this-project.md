@@ -1,8 +1,7 @@
 ## TODO/Short Term Ideas
 - [ ] Make all queries case-insensitive
 - [X] Add user information file that contains list of completed courses
-  - [ ] Update the `user` command to allow you to "logout" and "login" as other
-    users `user` and `user [username]`. Store data in `username.txt`
+  - [X] Add login and logout features
   - [ ] Allow each user to define their own set of aliases and blacklisted
     classes
 - [X] Implement interactive command that allows the user to add/remove courses
@@ -23,5 +22,6 @@
 ## Long Term Goals
 - [ ] Visualizer for the course graph
 - [ ] Turn this into a web app
+  - [ ] Implement a *secure* login system
 - [ ] Automagically get the course requisite graph into a local database via
   RegExp parsing or a friendlier website
