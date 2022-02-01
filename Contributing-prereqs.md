@@ -32,7 +32,9 @@ present.
 
 > In the file `Courses/Computer_Science_prereqs.txt`
 
-`(Life Sciences 30A, Life Sciences 30B) | (Mathematics 3A, Mathematics 3B) | (Mathematics 31A, Mathematics 31B)`: You can take any of the following "series" of courses to satisfy the requirement:
+`(Life Sciences 30A, Life Sciences 30B) | (Mathematics 3A, Mathematics 3B) |
+(Mathematics 31A, Mathematics 31B)`: You can take any of the following "series"
+of courses to satisfy the requirement:
 * Life Sciences 30A and 30B, or
 * Mathematics 3A and 3B, or
 * Mathematics 31A and 31B

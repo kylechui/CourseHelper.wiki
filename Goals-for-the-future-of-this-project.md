@@ -1,5 +1,5 @@
 ## TODO/Short Term Ideas
-- [ ] Make all queries case-insensitive
+- [X] Make all queries case-insensitive
 - [X] Add user information file that contains list of completed courses
   - [X] Add login and logout features
   - [ ] Allow each user to define their own set of aliases and blacklisted
