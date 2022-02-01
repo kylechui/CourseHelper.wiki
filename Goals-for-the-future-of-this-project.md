@@ -16,7 +16,7 @@
   - [X] List of pre-requisite courses necessary to take that class
   - [X] Whether or not the user has taken the class, whether or not the user can
     take that class, which courses are still needed to take it
-    - [ ] Figure out how DFS should work for choices and pathways
+    - [X] Figure out how DFS should work for choices and pathways
 
 
 ## Long Term Goals
